@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel - Al Hafiz Jewellers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="admin">
+<h2>Admin Panel</h2>
+<p>Login Password: <b>admin123</b> (demo)</p>
+<input id="pass" placeholder="Enter Password">
+<button onclick="login()">Login</button>
+
+<div id="panel" style="display:none">
+  <h3>Add Receipt</h3>
+  <input id="rcode" placeholder="4-digit code">
+  <input id="customer" placeholder="Customer Name">
+  <input id="product" placeholder="Product">
+  <input id="weight" placeholder="Weight">
+  <input id="price" placeholder="Price">
+  <input id="date" placeholder="Date">
+  <button onclick="addReceipt()">Save</button>
+</div>
+</section>
+
+<script src="admin.js"></script>
+</body>
+</html>
